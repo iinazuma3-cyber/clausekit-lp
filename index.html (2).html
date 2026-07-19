@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClauseKit — 個人開発者のための利用規約・プライバシーポリシー自動生成</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#121218; --ink-soft:#1c1c26; --paper:#f3f2ee; --line:#38384a;
+    --accent:#f0a94e; --accent-soft:#f0a94e2b; --blue:#7fb8ff; --text-dim:#a6a6b8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--ink); color:var(--paper); font-family:'Inter',sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased;}
+  .mono{font-family:'JetBrains Mono',monospace;} .disp{font-family:'Space Grotesk',sans-serif;}
+  a{color:inherit;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 28px;}
+
+  header{padding:28px 0 0;}
+  .nav{display:flex; justify-content:space-between; align-items:center;}
+  .logo{font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:19px; display:flex; align-items:center; gap:8px;}
+  .logo .dot{width:8px;height:8px;border-radius:50%; background:var(--accent); box-shadow:0 0 0 3px var(--accent-soft);}
+  .nav-tag{font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--text-dim); border:1px solid var(--line); padding:6px 12px; border-radius:100px;}
+
+  .hero{padding:88px 0 64px; display:grid; grid-template-columns:1.05fr 0.95fr; gap:56px; align-items:center;}
+  .eyebrow{font-family:'JetBrains Mono',monospace; font-size:12.5px; letter-spacing:0.08em; color:var(--blue); text-transform:uppercase; margin-bottom:22px; display:flex; align-items:center; gap:10px;}
+  .eyebrow::before{content:''; width:22px;height:1px; background:var(--blue);}
+  h1{font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(32px,4.4vw,50px); line-height:1.1; letter-spacing:-0.02em; margin-bottom:24px;}
+  h1 em{font-style:normal; color:var(--accent);}
+  .lede{font-size:17px; color:var(--text-dim); max-width:460px; margin-bottom:36px;}
+  .lede b{color:var(--paper);}
+
+  .form-card{background:var(--ink-soft); border:1px solid var(--line); border-radius:14px; padding:26px;}
+  .form-card h3{font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; margin-bottom:4px;}
+  .form-card .sub{font-size:13px; color:var(--text-dim); margin-bottom:20px;}
+  form{display:flex; flex-direction:column; gap:12px;}
+  label{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:6px; display:block;}
+  input[type=email], select{width:100%; background:var(--ink); border:1px solid var(--line); border-radius:8px; padding:12px 14px; color:var(--paper); font-family:'Inter',sans-serif; font-size:14.5px; outline:none; transition:border-color .15s ease; appearance:none;}
+  input[type=email]:focus, select:focus{border-color:var(--accent);}
+  select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23a6a6b8' stroke-width='1.4' fill='none'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 14px center;}
+  .field{margin-bottom:2px;}
+  button{margin-top:8px; background:var(--accent); color:#20140a; border:none; border-radius:8px; padding:14px 18px; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:15px; cursor:pointer; transition:transform .12s ease, background .15s ease;}
+  button:hover{background:#f5bd76; transform:translateY(-1px);}
+  .fineprint{font-size:11.5px; color:var(--text-dim); margin-top:14px;}
+  .confirm{display:none; text-align:center; padding:20px 0;}
+  .confirm.show{display:block;}
+  .confirm .check{width:40px;height:40px;border-radius:50%; background:var(--blue); color:var(--ink); display:flex;align-items:center;justify-content:center; margin:0 auto 14px; font-size:18px;}
+
+  /* signature: clause blocks assembling */
+  .assembly{position:relative;}
+  .assembly-label{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--text-dim); display:flex; justify-content:space-between; margin-bottom:10px; padding:0 2px;}
+  .blocks{background:#0a0a10; border:1px solid var(--line); border-radius:10px; padding:20px; display:flex; flex-direction:column; gap:10px;}
+  .block{display:flex; align-items:center; gap:12px; background:var(--ink-soft); border:1px solid var(--line); border-radius:8px; padding:14px 16px; opacity:0; animation:snap 0.5s ease forwards;}
+  .block:nth-child(1){animation-delay:0.1s;} .block:nth-child(2){animation-delay:0.3s;}
+  .block:nth-child(3){animation-delay:0.5s;} .block:nth-child(4){animation-delay:0.7s;}
+  .block:nth-child(5){animation-delay:0.9s;}
+  @keyframes snap{from{opacity:0; transform:translateX(-14px);} to{opacity:1; transform:translateX(0);}}
+  .block .num{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--accent); width:20px; flex-shrink:0;}
+  .block .label{font-size:13.5px; color:var(--paper); flex-grow:1;}
+  .block .check{margin-left:auto; color:var(--blue); font-size:13px;}
+  .assembly-result{margin-top:14px; background:linear-gradient(135deg,#1a1420,#141c26); border:1px solid var(--accent); border-radius:8px; padding:14px 16px; display:flex; align-items:center; gap:10px; opacity:0; animation:snap 0.5s ease forwards; animation-delay:1.2s;}
+  .assembly-result .icon{font-size:16px;}
+  .assembly-result .txt{font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--paper);}
+
+  .how{padding:100px 0 90px; border-top:1px solid var(--line);}
+  .how-head{max-width:520px; margin-bottom:56px;}
+  .how-head .eyebrow{color:var(--accent);} .how-head .eyebrow::before{background:var(--accent);}
+  h2{font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3vw,32px); font-weight:600; letter-spacing:-0.01em;}
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden;}
+  .step{background:var(--ink); padding:30px 26px;}
+  .step .n{font-family:'JetBrains Mono',monospace; color:var(--accent); font-size:13px; margin-bottom:16px;}
+  .step h4{font-family:'Space Grotesk',sans-serif; font-size:17px; margin-bottom:10px;}
+  .step p{font-size:14px; color:var(--text-dim);}
+
+  .forwho{padding:0 0 100px;}
+  .forwho .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .forwho .card{border:1px solid var(--line); border-radius:12px; padding:24px;}
+  .forwho .card .tag{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--blue); margin-bottom:10px; display:block;}
+  .forwho .card p{font-size:14px; color:var(--text-dim);}
+
+  footer{border-top:1px solid var(--line); padding:36px 0 48px; display:flex; justify-content:space-between; align-items:center; font-size:12.5px; color:var(--text-dim);}
+
+  @media (max-width:860px){
+    .hero{grid-template-columns:1fr; padding-top:56px;}
+    .steps, .forwho .grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="nav">
+    <div class="logo"><span class="dot"></span>ClauseKit</div>
+    <div class="nav-tag mono">PRIVATE BETA — 早期アクセス受付中</div>
+  </div>
+</header>
+
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow">LEGAL DOCS FOR INDIE BUILDERS</div>
+    <h1>利用規約とプライバシーポリシー、<br><em>3分</em>で組み立てる。</h1>
+    <p class="lede">
+      サービス名と連絡先を入力するだけ。データ収集・Cookie・第三者送信・準拠法まで、
+      必要な条項をブロックのように自動で組み立てます。<b>今日も、これで20分溶かしました。</b>
+    </p>
+
+    <div class="form-card" id="formCard">
+      <h3>早期アクセスに登録する</h3>
+      <p class="sub">Private Betaの招待を、先着順でお送りします。</p>
+
+      <form id="waitlistForm">
+        <div class="field">
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="stage">公開中/開発中のプロダクト</label>
+          <select id="stage" name="stage" required>
+            <option value="" disabled selected>選択してください</option>
+            <option value="shipped_no_legal">公開済みだが規約・ポリシーが未整備</option>
+            <option value="building">開発中、公開前に整備したい</option>
+            <option value="planning">構想段階</option>
+            <option value="multiple">複数プロダクトを運営中</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="persona">あなたに近いもの</label>
+          <select id="persona" name="persona" required>
+            <option value="" disabled selected>選択してください</option>
+            <option value="indie_developer">個人開発者</option>
+            <option value="freelancer">フリーランス</option>
+            <option value="startup">スタートアップ</option>
+            <option value="employee">会社員（副業）</option>
+          </select>
+        </div>
+        <button type="submit">Waitlistに参加する</button>
+        <p class="fineprint">スパムは送りません。招待の連絡のみ、月1〜2通程度です。</p>
+      </form>
+
+      <div class="confirm" id="confirmBox">
+        <div class="check">✓</div>
+        <h3>登録が完了しました</h3>
+        <p class="sub" style="margin-top:8px;">招待の準備ができ次第、メールでご連絡します。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="assembly">
+    <div class="assembly-label">
+      <span>ASSEMBLY.LOG</span>
+      <span>5 CLAUSES / 1 FORM</span>
+    </div>
+    <div class="blocks">
+      <div class="block"><span class="num">01</span><span class="label">取得する情報（メール・利用状況）</span><span class="check">✓</span></div>
+      <div class="block"><span class="num">02</span><span class="label">Cookie・トラッキングの扱い</span><span class="check">✓</span></div>
+      <div class="block"><span class="num">03</span><span class="label">第三者送信先（Supabase, Stripe等）</span><span class="check">✓</span></div>
+      <div class="block"><span class="num">04</span><span class="label">禁止事項・免責事項</span><span class="check">✓</span></div>
+      <div class="block"><span class="num">05</span><span class="label">準拠法・管轄裁判所</span><span class="check">✓</span></div>
+      <div class="assembly-result"><span class="icon">📄</span><span class="txt">privacy.html / terms.html を書き出しました</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap how">
+  <div class="how-head">
+    <div class="eyebrow">HOW IT WORKS</div>
+    <h2>質問に答えて、公開する。それだけです。</h2>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="n mono">01</div>
+      <h4>サービス情報を入力</h4>
+      <p>サービス名、運営者名、連絡先、扱うデータの種類を選ぶだけ。法律用語は不要です。</p>
+    </div>
+    <div class="step">
+      <div class="n mono">02</div>
+      <h4>条項が自動で組み上がる</h4>
+      <p>使っている外部サービス（Stripe、Supabase等）に応じて、必要な条項だけを自動選択。</p>
+    </div>
+    <div class="step">
+      <div class="n mono">03</div>
+      <h4>コードとして書き出す</h4>
+      <p>そのままデプロイできるHTML、またはMarkdownで書き出せます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap forwho">
+  <div class="grid">
+    <div class="card">
+      <span class="tag mono">FOR LAUNCH DAY</span>
+      <p>公開直前に「あ、規約がない」と気づいた人向け。今日中に終わらせられます。</p>
+    </div>
+    <div class="card">
+      <span class="tag mono">FOR MULTIPLE PROJECTS</span>
+      <p>複数のサイドプロジェクトを持つ人向け。プロダクトごとに使い回せます。</p>
+    </div>
+    <div class="card">
+      <span class="tag mono">FOR PEACE OF MIND</span>
+      <p>弁護士に頼むほどではないが、何もないのは不安、という人向け。</p>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div>ClauseKit — Private Beta</div>
+  <div class="mono">2026</div>
+</footer>
+
+<script>
+  document.getElementById('waitlistForm').addEventListener('submit', function(e){
+    e.preventDefault();
+
+    const form = e.target;
+    const submitBtn = form.querySelector('button');
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = '送信中...';
+    submitBtn.disabled = true;
+
+    const payload = {
+      email: document.getElementById('email').value,
+      stage: document.getElementById('stage').value,
+      persona: document.getElementById('persona').value
+    };
+
+    fetch('https://n8n-production-253a.up.railway.app/webhook/clausekit-waitlist', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+    .then(function(res){
+      if(!res.ok) throw new Error('送信に失敗しました');
+      document.getElementById('waitlistForm').style.display = 'none';
+      document.getElementById('confirmBox').classList.add('show');
+    })
+    .catch(function(err){
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+      alert('送信に失敗しました。時間をおいて再度お試しください。');
+      console.error(err);
+    });
+  });
+</script>
+
+</body>
+</html>
